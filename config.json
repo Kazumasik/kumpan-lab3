@@ -1,0 +1,9 @@
+{
+    "input_file": "input_text.txt",
+    "target_language": "en",
+    "module": "deeptr_new",
+    "output": "screen",
+    "max_chars": 500,
+    "max_words": 100,
+    "max_sentences": 5
+}
